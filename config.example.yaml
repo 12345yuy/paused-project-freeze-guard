@@ -1,0 +1,19 @@
+# Example configuration shape for paused-project-freeze-guard.
+# The CLI takes flags; this file only documents the shape.
+# Never commit real identifiers or credentials. Copy to config.yaml
+# for local notes (gitignored); keep real values out of git.
+
+# Whether the owner has paused the project.
+paused: true
+
+# Observed watcher state: enabled flag and next run (null = none scheduled).
+watcher_enabled: false
+watcher_next_run: null
+
+# Pending items frozen in order (invented placeholders).
+pending_items:
+  - item-a
+  - item-b
+
+# True only after an explicit restart order from the owner.
+restart_order_given: false

@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local configuration and state (may contain real identifiers)
+config.yaml
+freeze-state.json
+*.local.json
